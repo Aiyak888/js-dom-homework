@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../shared/base.css" />
+    <link rel="stylesheet" href="./css/catalog.css" />
+    <title>Каталог ресурсов</title>
+  </head>
+  <body>
+    <main class="page">
+      <p><a class="back" href="../index.html">К списку заданий</a></p>
+      <h1>Каталог ресурсов</h1>
+
+      <p id="notice" class="notice" role="status" hidden></p>
+
+      <section class="panel">
+        <div class="filters">
+          <label>
+            Поиск
+            <input id="search" type="search" placeholder="react, css, массивы" autocomplete="off" />
+          </label>
+          <label>
+            Категория
+            <select id="category"></select>
+          </label>
+          <label>
+            Сортировка по названию
+            <select id="sort">
+              <option value="asc">А до Я</option>
+              <option value="desc">Я до А</option>
+            </select>
+          </label>
+        </div>
+
+        <p id="counter" class="muted" aria-live="polite"></p>
+        <ul id="list" class="cards"></ul>
+        <p id="click-info" class="muted small"></p>
+      </section>
+
+      <section class="panel">
+        <h2>Добавить ресурс</h2>
+        <form id="add-form" class="form-grid" novalidate>
+          <label>
+            Название
+            <input name="title" type="text" autocomplete="off" />
+            <span class="error" data-error-for="title"></span>
+          </label>
+
+          <label>
+            Категория
+            <input name="category" type="text" list="category-list" autocomplete="off" />
+            <datalist id="category-list"></datalist>
+            <span class="error" data-error-for="category"></span>
+          </label>
+
+          <label>
+            Адрес
+            <input name="url" type="url" placeholder="https://example.com/page" autocomplete="off" />
+            <span class="error" data-error-for="url"></span>
+          </label>
+
+          <label>
+            Длительность, минут
+            <input name="duration" type="number" min="1" value="30" />
+            <span class="error" data-error-for="duration"></span>
+          </label>
+
+          <label class="checkbox">
+            <input name="free" type="checkbox" checked />
+            Бесплатный
+          </label>
+
+          <div>
+            <button class="button--primary" type="submit">Добавить</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="panel">
+        <button id="reset" class="button--danger" type="button">Сбросить данные приложения</button>
+        <p class="muted small">Удаляются только ключи каталога, остальное в браузере не трогаем.</p>
+      </section>
+    </main>
+
+    <script type="module" src="./js/main.js"></script>
+  </body>
+</html>
