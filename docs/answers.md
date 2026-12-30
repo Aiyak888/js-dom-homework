@@ -1,9 +1,9 @@
 # Тексты ответов для LMS
 
-Везде замени LOGIN на свой логин GitHub. Репозиторий: js-dom-homework.
+Логин GitHub: Aiyak888. Репозиторий: js-dom-homework.
 
-* Репозиторий: https://github.com/LOGIN/js-dom-homework
-* Публикация: https://LOGIN.github.io/js-dom-homework/
+* Репозиторий: https://github.com/Aiyak888/js-dom-homework
+* Публикация: https://Aiyak888.github.io/js-dom-homework/
 
 Коммиты для заданий 13 и 15 смотри командой `git log --oneline`
 (сообщения: "Задание 13..." и "Задание 15...").
