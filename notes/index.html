@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../shared/base.css" />
+    <link rel="stylesheet" href="./css/notes.css" />
+    <title>Заметки</title>
+  </head>
+  <body>
+    <main class="page">
+      <p><a class="back" href="../index.html">К списку заданий</a></p>
+      <h1>Заметки</h1>
+
+      <section class="panel">
+        <form id="note-form" novalidate>
+          <label for="note-text">Текст заметки</label>
+          <textarea id="note-text" name="text" rows="3"></textarea>
+          <p id="note-error" class="error" role="alert"></p>
+          <div class="actions">
+            <button id="submit-btn" class="button--primary" type="submit">Добавить</button>
+            <button id="cancel-btn" type="button" hidden>Отмена</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="panel">
+        <p id="empty" class="muted">Заметок пока нет. Напишите первую выше.</p>
+        <ul id="notes" class="notes"></ul>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
