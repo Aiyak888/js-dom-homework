@@ -1,0 +1,23 @@
+.task {
+  margin-bottom: 16px;
+}
+
+.task pre {
+  margin: 8px 0 0;
+  padding: 12px;
+  overflow-x: auto;
+  border-radius: 8px;
+  background: #f1f1f4;
+  font-size: 13px;
+  line-height: 1.5;
+  white-space: pre-wrap;
+}
+
+.ok {
+  color: #15803d;
+}
+
+.fail {
+  color: var(--danger);
+  font-weight: 700;
+}
